@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "youraddon@example.com": {
+      "updates": [
+        {
+          "version": "1.4",
+          "update_link": "https://github.com/yourname/youraddon/releases/download/v1.2.0/youraddon.xpi",
+        }
+      ]
+    }
+  }
+}
