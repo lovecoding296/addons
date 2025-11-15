@@ -1,10 +1,10 @@
 {
   "addons": {
-    "youraddon@example.com": {
+    "linkedinpro@example.com": {
       "updates": [
         {
-          "version": "1.4",
-          "update_link": "https://github.com/yourname/youraddon/releases/download/v1.2.0/youraddon.xpi",
+          "version": "1.5",
+          "update_link": "https://github.com/lovecoding296/addons/releases/download/v1.5/linkedin_pro-1.5.xpi",
         }
       ]
     }
